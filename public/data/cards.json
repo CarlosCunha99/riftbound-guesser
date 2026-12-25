@@ -2052,7 +2052,8 @@
   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/93e91aa99eb09baa68dd95b0013a89d9ffde5240-744x1039.png",
   "labels": [],
   "tags": [
-   "Yordle"
+   "Yordle",
+   "Bandle City"
   ],
   "ability": "When I attack, you may pay [C] to play a card with [Hidden] from your hand, ignoring its cost. If it's a unit, play it here.",
   "artist": "Kudos Productions"
@@ -2288,7 +2289,7 @@
    "Spirit",
    "Shadow Isles"
   ],
-  "ability": "The first time a friendly unit dies each turn, draw 1.",
+  "ability": "The first time another friendly unit dies each turn, draw 1.",
   "artist": "Michal Ivan"
  },
  {
@@ -4393,7 +4394,7 @@
   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d4f746c396df48623ef8a4df763b5deb47f59339-744x1039.png",
   "labels": [],
   "tags": [],
-  "ability": "If a combat where you are the attacker ends in a tie, recall ALL units instead. (Send them to base. This isn't a move. Ties are calculated after combat damage is dealt.)",
+  "ability": "If a combat where you are the attacker ends in a tie that would recall any of your units, recall all units at that battlefield instead. (Send them to base. This isn't a move. Ties are calculated after combat damage is dealt.)",
   "artist": "Kudos Productions"
  },
  {
@@ -4552,7 +4553,7 @@
    "Champion"
   ],
   "tags": [
-   "Vi",
+   "Karma",
    "Ionia"
   ],
   "ability": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nWhen you recycle one or more cards to your Main Deck, buff a friendly unit. (If it doesn't have a buff, it gets a +1 [M] buff. Runes aren't cards.)",
@@ -4807,7 +4808,7 @@
   "tags": [
    "Kai'Sa"
   ],
-  "ability": "[T]: [Reaction] — [Add] [C]. Use only to play spells. (Abilities that add resources can't be reacted to.)",
+  "ability": "[T]: [Reaction] — [Add] [A]. Use only to play spells. (Abilities that add resources can't be reacted to.)",
   "artist": "Kudos Productions"
  },
  {
@@ -5143,7 +5144,7 @@
   "tags": [
    "Teemo"
   ],
-  "ability": "You may pay [1] to hide a card with [Hidden] instead of [C].\n[1], [T]: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
+  "ability": "You may pay [1] to hide a card with [Hidden] instead of [A].\n[1], [T]: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
   "artist": "Shawn Lee"
  },
  {
@@ -5249,7 +5250,7 @@
   "tags": [
    "Miss Fortune"
   ],
-  "ability": "[Action] (Play on your turn or in showdowns.)\nPay any amount of [C] to deal that much damage to all enemy units at a battlefield.",
+  "ability": "[Action] (Play on your turn or in showdowns.)\nPay any amount of [A] to deal that much damage to all enemy units at a battlefield.",
   "artist": "Kudos Productions"
  },
  {
@@ -5269,7 +5270,7 @@
   "tags": [
    "Sett"
   ],
-  "ability": "If a buffed unit you control would die, you may pay [C], exhaust me, and spend its buff to heal it, exhaust it, and recall it instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me.",
+  "ability": "If a buffed unit you control would die, you may pay [A], exhaust me, and spend its buff to heal it, exhaust it, and recall it instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me.",
   "artist": "Envar Studio"
  },
  {
