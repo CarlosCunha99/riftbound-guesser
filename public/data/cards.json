@@ -548,7 +548,7 @@
   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png",
   "labels": [],
   "tags": [],
-  "ability": "Deal 3 to a unit.",
+  "ability": "Deal 3 to a unit.\nDeal 3 to a unit.",
   "artist": "Kudos Productions"
  },
  {
@@ -4830,7 +4830,7 @@
   "tags": [
    "Kai'Sa"
   ],
-  "ability": "Deal 2 to a unit.",
+  "ability": "Deal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.",
   "artist": "Kudos Productions"
  },
  {
@@ -6506,7 +6506,7 @@
   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/293518dcf6c2f9e3f59a2e259826fd813436b3a5-744x1039.png",
   "labels": [],
   "tags": [],
-  "ability": "Ready a unit.\nWhen you play a card with Energy cost [7] or more, you may play this from your trash for [1][C][C]. Then banish this.\n▲\n[OLD TEXT]",
+  "ability": "Ready a unit.\nWhen you play a card with Energy cost [7] or more, you may play this from your trash for [1][C][C]. Then banish this.",
   "artist": "Kudos Productions"
  },
  {
@@ -7859,7 +7859,7 @@
   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1799cd4c46fcf0243b4022de2d427b15e67a15ad-744x1039.png",
   "labels": [],
   "tags": [],
-  "ability": "[Hidden] (Hide now for [A] to react with later for [0].)\nWhen you play me, give a friendly unit +3 [M] this turn, then recycle me if I was played from face down.\n▲\n[OLD TEXT]",
+  "ability": "[Hidden] (Hide now for [A] to react with later for [0].)\nWhen you play me, give a friendly unit +3 [M] this turn, then recycle me if I was played from face down.",
   "artist": "Six More Vodka"
  },
  {
@@ -9303,7 +9303,7 @@
   "tags": [
    "Evelynn"
   ],
-  "ability": "[Reaction] (Play any time, even before spells and abilities resolve.)\nThe next unit you play this turn, even from face down, can be played to any battlefield. When you play it, [Buff] it. (Give it a +1 [M] buff if it doesn't have one.)\n▲\n[OLD TEXT]",
+  "ability": "[Reaction] (Play any time, even before spells and abilities resolve.)\nThe next unit you play this turn, even from face down, can be played to any battlefield. When you play it, [Buff] it. (Give it a +1 [M] buff if it doesn't have one.)",
   "artist": "Polar Engine Studio"
  },
  {
@@ -9549,7 +9549,7 @@
    "Ixtal",
    "Neeko"
   ],
-  "ability": "(Neutral cards can go in decks of any Domain.)\nIf Neeko is in your deck, choose up to 3 different legends in addition to your starting legend. (Different means none match names.)\nWhen you play me, choose one of those Legends and add it to your Legend Zone while I'm on the board.\n▲\n[OLD TEXT]",
+  "ability": "(Neutral cards can go in decks of any Domain.)\nIf Neeko is in your deck, choose up to 3 different legends in addition to your starting legend. (Different means none match names.)\nWhen you play me, choose one of those Legends and add it to your Legend Zone while I'm on the board.",
   "artist": "Luscinia Studio"
  },
  {
@@ -10743,7 +10743,7 @@
   "artist": "Envar Studio"
  },
  {
-  "id": "sfd-054a-221",
+  "id": "sfd-054-221",
   "name": "Jax, Unmatched",
   "title": "Jax, Unmatched",
   "type": "Champion",
@@ -10753,8 +10753,8 @@
   "might": 5,
   "set": "Spiritforged",
   "setCode": "SFD",
-  "rarity": "Showcase",
-  "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1d2eae793e415c5f53d7b11c335b5f0ed08c2086-744x1039.png",
+  "rarity": "Rare",
+  "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png",
   "labels": [
    "Champion"
   ],
@@ -10763,7 +10763,7 @@
    "Icathia"
   ],
   "ability": "[Deflect] (Opponents must pay [A] to choose me with a spell or ability.)\nYour Equipment everywhere have [Quick-Draw]. (Each gains [Reaction]. When you play it, attach it to a unit you control.)",
-  "artist": "League Splash Team"
+  "artist": "Envar Studio"
  },
  {
   "id": "sfd-055-221",
@@ -14175,7 +14175,7 @@
   "artist": "Envar Studio"
  },
  {
-  "id": "sfd-223-star-221",
+  "id": "sfd-223-221",
   "name": "Vayne, Hunter — Spiritforged",
   "title": "Vayne, Hunter",
   "type": "Champion",
@@ -14186,7 +14186,7 @@
   "set": "Spiritforged",
   "setCode": "SFD",
   "rarity": "Showcase",
-  "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/75f9eac062e43105ee602b6050fe230fb8d2dce5-744x1039.png",
+  "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f8caecc98cb5dae1b818677ef5baaaa4a5f7cb2-744x1039.png",
   "labels": [
    "Champion"
   ],
@@ -14257,7 +14257,7 @@
   "artist": "Envar Studio"
  },
  {
-  "id": "sfd-230-221",
+  "id": "sfd-230-star-221",
   "name": "Teemo, Strategist — Spiritforged",
   "title": "Teemo, Strategist",
   "type": "Champion",
@@ -14268,7 +14268,7 @@
   "set": "Spiritforged",
   "setCode": "SFD",
   "rarity": "Showcase",
-  "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f0962b840d228ad551fb9334fe9bdf76d209e7d-744x1039.png",
+  "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5e31f0ea037604aa531d84c1d56d26f255210b7c-744x1039.png",
   "labels": [
    "Champion"
   ],
